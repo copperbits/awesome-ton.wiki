@@ -2,12 +2,12 @@
   - [Copperbits](#copperbits)
     - [About source and github repositories](#about-source-and-github-repositories)
   - [About TON](#about-ton)
-    - [What about exchanges? I want to buy some Grams.](what-about-exchanges-i-want-to-buy-some-grams)
-    - [Is https://test.ton.org/download.html an official resource?](is-https-test-ton-org-download-html-an-official-resource)
-    - [Why source code is in two places: http://test.ton.org/downloads and on GitHub?](why-source-code-is-in-two-places-http-test-ton-org-downloads-and-on-github)
-  - [Errors and problems with TON lite-client](errors-and-problems-with-ton-lite-client)
-    - [Error "dyld: Library not loaded: /usr/local/lib/libgflags.2.dylib"](error-dyld-library-not-loaded-usr-local-lib-libgflags-2-dylib)
-    - [I have only "Start" and "Close" messages when I run a node](i-have-only-start-and-close-messages-when-i-run-a-node)
+    - [What about exchanges? I want to buy some Grams.](#what-about-exchanges-i-want-to-buy-some-grams)
+    - [Is https://test.ton.org/download.html an official resource?](#is-https-test-ton-org-download-html-an-official-resource)
+    - [Why source code is in two places: http://test.ton.org/downloads and on GitHub?](#why-source-code-is-in-two-places-http-test-ton-org-downloads-and-on-github)
+  - [Errors and problems with TON lite-client](#errors-and-problems-with-ton-lite-client)
+    - [Error "dyld: Library not loaded: /usr/local/lib/libgflags.2.dylib"](#error-dyld-library-not-loaded-usr-local-lib-libgflags-2-dylib)
+    - [I have only "Start" and "Close" messages when I run a node](#i-have-only-start-and-close-messages-when-i-run-a-node)
 
 ## Copperbits
 
