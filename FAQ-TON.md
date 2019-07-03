@@ -7,7 +7,6 @@
     - [Is https://test.ton.org/download an official resource?](#is-httpstesttonorgdownload-an-official-resource)
     - [Why source code is in two places: https://test.ton.org/downloads and on GitHub?](#why-source-code-is-in-two-places-httpstesttonorgdownloads-and-on-github)
 - [Errors and problems](#errors-and-problems)
-  - [Errors and problems with TON lite-client](#errors-and-problems-with-ton-lite-client)
     - [Error "dyld: Library not loaded: /usr/local/lib/libgflags.2.dylib"](#error-dyld-library-not-loaded-usrlocalliblibgflags2dylib)
     - [I have only "Start" and "Close" messages when I run a node](#i-have-only-start-and-close-messages-when-i-run-a-node)
 
@@ -27,17 +26,13 @@
 > 1. This is only one real source of information and code at this moment, and there was no denial from official representatives.
 > 2. The updates on https://test.ton.org/download.html show the development of the code, so it does not look like a scam.
 
-> So if someone is really paranoid, he shouldn’t download and compile it either.
-
 #### Why source code is in two places: https://test.ton.org/downloads and on GitHub?
-> 1.  1. Should I explain to you the difference/benefits of ’git’ repo in front of ’tar.xz’ archive? :wink:
-> 2. On GitHub, you can find a bunch of additions like building instructions/docker/ etc. in the pinned README, that devs build around the original source code.
+> On GitHub, you can find a bunch of additions like building instructions/docker/ etc. in the pinned README, that devs build around the original source code.
 
 #### What about free grams that can I get? How much can I get from free Gram services?
 > You can get as many as wishes.
 
 ## Errors and problems
-### Errors and problems with TON lite-client
 #### Error "dyld: Library not loaded: /usr/local/lib/libgflags.2.dylib"
 > just do
 
