@@ -1,7 +1,4 @@
 ## Contents
-- [Copperbits](#copperbits)
-    - [About source and github repositories](#about-source-and-github-repositories)
-- [About TON](#about-ton)
   - [Common](#common)
     - [What about exchanges? I want to buy some Grams now.](#what-about-exchanges-i-want-to-buy-some-grams-now)
     - [What about free grams that can I get? How much can I get from free Gram services?](#what-about-free-grams-thatcan-i-get-how-much-can-i-get-from-free-gram-services)
@@ -16,17 +13,6 @@
 
 ***
 
-## Copperbits
-#### About source and github repositories
-> http://test.ton.org/downloads.html - is the "official"* ton client tarball
-
-> https://github.com/copperbits/TON - community version with added features but sometimes outdated code and releases
-
-> https://github.com/poma/ton-lite-client - unchanged up to date version of tarball but on github. Also fresh binaries and Docker container
-
-> *There is no official statement that ton.org is related to TON network. But this is only one real source of information and code at this moment.
-
-## About TON
 ### Common
 #### What about exchanges? I want to buy some Grams now.
 > At the moment there is only (unofficial) test network, the currency in which costs nothing. Buy Grams is impossible before the launch of the official mainnet - beware scam!
